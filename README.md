@@ -2,7 +2,7 @@
 
 **Semere** — DevOps Engineer & Linux Systems Administrator, based in Berlin.
 
-Studying systems programming at 42 Berlin and pursuing an M.Sc. in Cyber Security at IU International University of Applied Sciences. Focused on infrastructure automation, backend systems, and network security. I'd rather run infrastructure I can fully explain than infrastructure that "just works" — everything here is declared in code, checked into git, and rebuildable from scratch.
+Studying systems programming at 42 Berlin. Focused on infrastructure automation, backend systems, and network security. I'd rather run infrastructure I can fully explain than infrastructure that "just works" — everything here is declared in code, checked into git, and rebuildable from scratch.
 
 ## Now
 
